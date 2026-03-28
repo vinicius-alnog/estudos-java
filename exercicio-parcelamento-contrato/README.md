@@ -63,5 +63,4 @@ src/
 ## Autor
 
 Vinicius Nogueira
-* GitHub: **@vinicius-alnog**
-* LinkedIn: **Vinicius Nogueira**
+* LinkedIn: https://www.linkedin.com/in/viniciusalnogueira/
